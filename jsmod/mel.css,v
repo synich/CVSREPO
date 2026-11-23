@@ -1,9 +1,15 @@
-head	1.19;
+head	1.20;
 access;
 symbols;
 locks; strict;
 comment	@# @;
 
+
+1.20
+date	2026.11.23.16.16.29;	author u0_a108;	state Exp;
+branches;
+next	1.19;
+commitid	1006B0466DD7A12A96A;
 
 1.19
 date	2026.11.16.16.12.01;	author u0_a108;	state Exp;
@@ -121,19 +127,19 @@ desc
 @@
 
 
-1.19
+1.20
 log
-@fix: nav color
+@fix: var color
 @
 text
 @/*ver261115*/
-:root{--mel-max-width:90rem;}
+:root{--mel-max-width:90rem;--mel-nav-bg:#4a51a9;}
 /*---base elem---*/
 html{box-sizing:border-box;}
 *,*::before,*::after{box-sizing:inherit;}
 body{max-width:var(--mel-max-width);color:#111;background:#f2f2f2;margin:0 auto;}
-header{font-size:2em;background:#4a51a9;color:#e0e7ff;padding-top:0.5em;padding-left:0.5em;font-weight:bold;}
-nav {background: #0770dd;padding:0 0.5em;margin:0 auto;display: flex;}
+header{font-size:2em;background:var(--mel-nav-bg);color:#e0e7ff;padding-top:0.5em;padding-left:0.5em;font-weight:bold;}
+nav {background:var(--mel-nav-bg);padding:0 0.5em;margin:0 auto;display: flex;}
 main{}
 article{background:#ececec;margin:0 auto;padding:0 1rem;}
 footer{text-align: center;}
@@ -220,6 +226,21 @@ box-shadow: 0 4px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2);}
 .resp-btn {width:25%;}
 @@media screen and (min-width: 800px){body{padding:0 2rem;} .resp-btn{width:15%;}}
 @@media screen and (min-width: 1200px){body{padding:0 4rem;}}
+@
+
+
+1.19
+log
+@fix: nav color
+@
+text
+@d2 1
+a2 1
+:root{--mel-max-width:90rem;}
+d7 2
+a8 2
+header{font-size:2em;background:#4a51a9;color:#e0e7ff;padding-top:0.5em;padding-left:0.5em;font-weight:bold;}
+nav {background: #0770dd;padding:0 0.5em;margin:0 auto;display: flex;}
 @
 
 
