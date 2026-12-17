@@ -1,9 +1,15 @@
-head	1.20;
+head	1.21;
 access;
 symbols;
 locks; strict;
 comment	@# @;
 
+
+1.21
+date	2026.12.17.15.24.38;	author u0_a108;	state Exp;
+branches;
+next	1.20;
+commitid	1006B23FEB61C033B30;
 
 1.20
 date	2026.11.23.16.16.29;	author u0_a108;	state Exp;
@@ -127,9 +133,9 @@ desc
 @@
 
 
-1.20
+1.21
 log
-@fix: var color
+@fix: no inside in li
 @
 text
 @/*ver261115*/
@@ -154,7 +160,7 @@ pre{white-space:pre-wrap;font-size:1.1em;}
 code{background-color:#f1f1f1;font-size:1.1em;color:#d73737;}
 pre code{display: block;border: 1px solid #cccccc;}
 blockquote{border-left:4px solid #bbb;padding-left:0.5em;}
-ul li{list-style:circle inside;}ol li{list-style:decimal inside;}
+ul li{list-style:circle;}ol li{list-style:decimal;}
 table{border-collapse:collapse;border:1px solid;width:100%}th{border:1px solid;}td{border:1px solid;}
 img {max-width: 100%;}
 
@@ -226,6 +232,17 @@ box-shadow: 0 4px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2);}
 .resp-btn {width:25%;}
 @@media screen and (min-width: 800px){body{padding:0 2rem;} .resp-btn{width:15%;}}
 @@media screen and (min-width: 1200px){body{padding:0 4rem;}}
+@
+
+
+1.20
+log
+@fix: var color
+@
+text
+@d23 1
+a23 1
+ul li{list-style:circle inside;}ol li{list-style:decimal inside;}
 @
 
 
